@@ -1,3 +1,9 @@
+psychtoolbox-3-nonfree (3.0.19.14-1) neurodebian; urgency=medium
+
+  * Fresh upstream
+
+ -- Yaroslav Halchenko <debian@onerussian.com>  Mon, 12 Aug 2024 17:07:49 -0400
+
 psychtoolbox-3-nonfree (3.0.19.9-1) neurodebian; urgency=medium
 
   * Fresh upstream
