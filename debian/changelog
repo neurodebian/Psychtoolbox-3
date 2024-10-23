@@ -1,3 +1,11 @@
+psychtoolbox-3-nonfree (3.0.19.14-2) neurodebian; urgency=medium
+
+  * debian/control
+    - depend on libgl1 and preferred alternative to now deprecated
+      libgl1-mesa-glx which shipped/depended on both libGL and libGLX_mesa
+
+ -- Yaroslav Halchenko <debian@onerussian.com>  Wed, 23 Oct 2024 10:59:22 -0400
+
 psychtoolbox-3-nonfree (3.0.19.14-1) neurodebian; urgency=medium
 
   * Fresh upstream
