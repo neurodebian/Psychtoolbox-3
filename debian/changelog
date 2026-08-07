@@ -1,3 +1,9 @@
+psychtoolbox-3-nonfree (3.0.22.2-1) neurodebian; urgency=medium
+
+  * Forgotten for awhile to be uploaded non-free component
+
+ -- Yaroslav Halchenko <debian@onerussian.com>  Fri, 07 Aug 2026 13:08:29 -0400
+
 psychtoolbox-3-nonfree (3.0.19.14-2) neurodebian; urgency=medium
 
   * debian/control
